@@ -186,6 +186,58 @@ npm run web
 ```bash
 npm run android
 ```
+## 🧪 How to Test / Demo the Application
+
+Follow the steps below to properly test the full application.
+
+### ✅ Step 1: Start MongoDB
+
+If using local MongoDB:
+```
+mongod
+```
+Keep this terminal running.
+
+If MongoDB is installed as a system service, ensure it is running.
+
+### ✅ Step 2: Start Backend Server
+```
+cd backend
+npm install
+npm run dev
+```
+Expected output:
+```
+Server running on port 5000
+MongoDB Connected
+```
+
+If testing for the first time, seed the database:
+```
+npm run seed
+```
+
+### ✅ Step 3: Run Web App
+```
+cd web
+npm install
+npm run dev
+```
+Open in browser:
+```
+http://localhost:5173
+```
+### ✅ Step 4: Run Mobile App (Expo)
+```
+cd mobile
+npm install
+npm run web
+```
+Or:
+```
+npm run android
+```
+
 
 ⚠️ **Note:** Make sure backend is running before starting the mobile app.
 
